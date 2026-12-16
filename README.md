@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/AmirAmj00/Jenesyx/985e08d64b21b076c6fc0c3f1fb16d6843a0b349/contrib-heatmap.svg">
+<img src="https://raw.githubusercontent.com/atharhive/atharhive/output/snake.svg">
   
 <h1>🖥My Expertise</h1>
 <img src='https://skillicons.dev/icons?i=html,css,js,git,github,react,nextjs,tailwind,bootstrap,sass,py,materialui'/>
