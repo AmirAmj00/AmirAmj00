@@ -9,4 +9,7 @@
 
 
 <img class="w-full" alt="An animation of pacman eating the github user contributions (like pacman game)" src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/refs/heads/main/public/assets/pacman.svg">
-<img height="150" alt="streak graph" class="max-w-full" src="https://streak-stats.demolab.com?user=maurodesouza&amp;locale=en&amp;mode=daily&amp;theme=dracula&amp;hide_border=false&amp;border_radius=5&amp;order=3">
+<div align='center'>
+  <img height="150" alt="streak graph" class="max-w-full" src="https://streak-stats.demolab.com?user=maurodesouza&amp;locale=en&amp;mode=daily&amp;theme=dracula&amp;hide_border=false&amp;border_radius=5&amp;order=3">
+
+</div>
