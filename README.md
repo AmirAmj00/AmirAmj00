@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align='center'>
+  <h1>Amir Amj</h1>
+  <p>Hello, I am an IT engineer and a programme :) </p>
+</div>
+<h1>🖥My Expertise</h1>
+<img src='https://skillicons.dev/icons?i=html,css,js,git,github,react,nextjs,tailwind,bootstrap,sass,py,materialui'/>
+<h1>🌐Socials</h1>
 
-<!--
-**AmirAmj00/AmirAmj00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@Amir_kaka) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@%D8%A7%D9%85%DB%8C%D8%B1%D8%B4%D8%A7%D9%87-%D8%B84%D8%B7) 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=AmirAmj00&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=AmirAmj00&theme=blue_navy&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=AmirAmj00&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
